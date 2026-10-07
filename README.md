@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Rupeshkumar96/Leet_Code_Practice/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Rupeshkumar96/Leet_Code_Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/Rupeshkumar96/Leet_Code_Practice/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/Rupeshkumar96/Leet_Code_Practice/tree/master/0169-majority-element) |
 | [0239-sliding-window-maximum](https://github.com/Rupeshkumar96/Leet_Code_Practice/tree/master/0239-sliding-window-maximum) |
 ## Queue
 |  |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Rupeshkumar96/Leet_Code_Practice/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/Rupeshkumar96/Leet_Code_Practice/tree/master/0169-majority-element) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -48,4 +50,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Rupeshkumar96/Leet_Code_Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Hash Table
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Rupeshkumar96/Leet_Code_Practice/tree/master/0169-majority-element) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Rupeshkumar96/Leet_Code_Practice/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Rupeshkumar96/Leet_Code_Practice/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Rupeshkumar96/Leet_Code_Practice/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
