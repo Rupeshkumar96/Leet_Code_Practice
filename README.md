@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/Rupeshkumar96/Leet_Code_Practice/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Rupeshkumar96/Leet_Code_Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0509-fibonacci-number](https://github.com/Rupeshkumar96/Leet_Code_Practice/tree/master/0509-fibonacci-number) |
 ## Hash Table
 |  |
 | ------- |
@@ -85,10 +86,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Rupeshkumar96/Leet_Code_Practice/tree/master/0050-powx-n) |
+| [0509-fibonacci-number](https://github.com/Rupeshkumar96/Leet_Code_Practice/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Rupeshkumar96/Leet_Code_Practice/tree/master/0050-powx-n) |
+| [0509-fibonacci-number](https://github.com/Rupeshkumar96/Leet_Code_Practice/tree/master/0509-fibonacci-number) |
 ## Quicksort
 |  |
 | ------- |
@@ -109,4 +112,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/Rupeshkumar96/Leet_Code_Practice/tree/master/0074-search-a-2d-matrix) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Rupeshkumar96/Leet_Code_Practice/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
